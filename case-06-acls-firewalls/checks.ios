@@ -1,0 +1,2 @@
+! Hit counters go up on the lines that matched the test traffic
+show access-lists

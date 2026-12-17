@@ -1,0 +1,5 @@
+`comment("Only returns events that have an action field")`
+action!=purchase
+
+`comment("Also returns events with no action field at all")`
+NOT action=purchase

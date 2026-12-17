@@ -1,0 +1,4 @@
+index=web sourcetype=access_combined status=200 action=purchase
+| stats sum(price) as sales by product_name
+| where sales > 15000
+| sort - sales

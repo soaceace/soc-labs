@@ -1,0 +1,6 @@
+ip access-list standard File_Server_Restrictions
+ permit host 192.168.20.4
+ permit host 192.168.100.100
+ deny any
+interface e0/1/0
+ ip access-group File_Server_Restrictions out
