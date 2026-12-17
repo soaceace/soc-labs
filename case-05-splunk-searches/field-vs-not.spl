@@ -1,5 +1,7 @@
-`comment("Only returns events that have an action field")`
+``` Two separate searches. Run each one alone and compare the counts. ```
+
+``` 1. Only returns events that have an action field ```
 action!=purchase
 
-`comment("Also returns events with no action field at all")`
+``` 2. Also returns events with no action field at all ```
 NOT action=purchase
